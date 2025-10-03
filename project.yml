@@ -1,0 +1,45 @@
+name: BladeofBetrayal
+options:
+  bundleIdPrefix: com.conjuredrealms
+  deploymentTarget:
+    iOS: 15.0
+  developmentLanguage: en
+settings:
+  CLANG_CXX_LANGUAGE_STANDARD: c++17
+  CLANG_ENABLE_OBJC_ARC: YES
+  HEADER_SEARCH_PATHS:
+    - thirdparty
+    - Engines/Database
+    - Engines/Math
+    - Engines/Graphics
+    - Engines/Utility
+    - Engines/Sound
+    - Engines/Input
+    - thirdparty/Tremor
+    - Bob
+    - Bob/Tutorial
+    - iOS
+targets:
+  BladeofBetrayal:
+    type: application
+    platform: iOS
+    sources:
+      - path: iOS
+      - path: source
+      - path: Engines
+      - path: Bob
+      - path: thirdparty
+    info:
+      path: iOS/Info.plist
+      properties:
+        CFBundleDisplayName: Blade of Betrayal
+        CFBundleShortVersionString: "2.0"
+        CFBundleVersion: "1"
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      INFOPLIST_FILE: iOS/Info.plist
+      PRODUCT_BUNDLE_IDENTIFIER: com.conjuredrealms.bladeofbetrayal
+      PRODUCT_NAME: BladeofBetrayal
+      TARGETED_DEVICE_FAMILY: "1,2"

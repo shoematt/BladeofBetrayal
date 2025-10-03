@@ -24,6 +24,7 @@
 #include "registry.h"
 #include "codebook.h"
 #include "misc.h"
+#include "TremorBlock.h"
 #include "block.h"
 
 #define LSP_FRACBITS 14

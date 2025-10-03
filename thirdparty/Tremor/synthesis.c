@@ -22,6 +22,7 @@
 #include "codec_internal.h"
 #include "registry.h"
 #include "misc.h"
+#include "TremorBlock.h"
 #include "block.h"
 
 int vorbis_synthesis(vorbis_block *vb,ogg_packet *op,int decodep){

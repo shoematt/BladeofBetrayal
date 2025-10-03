@@ -24,6 +24,7 @@
 #include "registry.h"
 #include "codebook.h"
 #include "misc.h"
+#include "TremorBlock.h"
 #include "os.h"
 #include "block.h"
 
